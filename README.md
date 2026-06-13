@@ -1,4 +1,5 @@
-## Hi there 👋
+[![GitHub Streak](https://streak-stats.demolab.com/?user=bhlk64)](https://git.io/streak-stats)
+
 
 <!--
 **bhlk64/bhlk64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
